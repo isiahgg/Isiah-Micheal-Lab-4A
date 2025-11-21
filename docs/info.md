@@ -9,12 +9,10 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
-
+1 bit full adder combinational circuit adding and carrying binary numbers.
 ## How to test
 
-Explain how to use your project
-
+Basically as you turn on each input it shows an output wther its 1 0 or 1 and carry
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+No external hardware used.
